@@ -63,7 +63,6 @@ The project implements the following ETL workflow:
 ```text
 NEXORA/
 │
-├── 00_setup/
 │
 ├── 01_datasets/
 │   ├── source_crm/
